@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsharpFizzBuzz", "CsharpFizzBuzz.csproj", "{F1DBF046-831C-A90D-95A5-79321F1B9BF6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1DBF046-831C-A90D-95A5-79321F1B9BF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1DBF046-831C-A90D-95A5-79321F1B9BF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1DBF046-831C-A90D-95A5-79321F1B9BF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1DBF046-831C-A90D-95A5-79321F1B9BF6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE6110C5-A0FA-4920-A937-9AD5766A60D4}
+	EndGlobalSection
+EndGlobal
