@@ -1,4 +1,4 @@
-﻿for (int i = 1; i < 100; i++)
+﻿for (int i = 1; i <= 100; i++)
 {
     int fizz = i % 3;
     int buzz = i % 5;
